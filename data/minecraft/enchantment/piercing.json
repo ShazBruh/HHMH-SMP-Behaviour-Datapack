@@ -24,13 +24,13 @@
     "hhmhsmp:greater_enchantments/greater_power"
   ],
   "max_cost": {
-    "base": 10,
+    "base": 50,
     "per_level_above_first": 10
   },
-  "max_level": 5,
+  "max_level": 10,
   "min_cost": {
     "base": 1,
-    "per_level_above_first": 5
+    "per_level_above_first": 10
   },
   "slots": [
     "mainhand"

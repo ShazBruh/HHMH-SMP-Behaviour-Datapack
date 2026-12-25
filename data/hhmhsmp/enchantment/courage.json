@@ -21,13 +21,13 @@
     "hhmhsmp:greater_enchantments/greater_protection"
   ],
   "max_cost": {
-    "base": 50,
-    "per_level_above_first": 20
+    "base": 90,
+    "per_level_above_first": 30
   },
   "max_level": 10,
   "min_cost": {
     "base": 30,
-    "per_level_above_first": 15
+    "per_level_above_first": 10
   },
   "slots": [
       "armor"
