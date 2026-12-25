@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:adventure/root",
+  "criteria": {
+    "lapis": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:lapis_lazuli"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": "It's not diamond, alright",
+    "icon": {
+      "id": "minecraft:lapis_lazuli"
+    },
+    "title": "La Peace"
+  },
+  "requirements": [
+    [
+      "lapis"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

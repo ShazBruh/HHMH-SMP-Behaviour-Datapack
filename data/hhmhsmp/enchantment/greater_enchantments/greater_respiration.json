@@ -1,0 +1,39 @@
+{
+  "anvil_cost": 30,
+  "description": {
+    "text": "Greater Respiration",
+    "type": "text",
+    "color": "#FF55FF"
+  },
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 2.5,
+          "per_level_above_first": 2.5
+        },
+        "attribute": "minecraft:oxygen_bonus",
+        "id": "minecraft:enchantment.respiration",
+        "operation": "add_value"
+      }
+    ]
+  },
+  "exclusive_set": [
+    "minecraft:respiration"
+  ],
+  "max_cost": {
+    "base": 100,
+    "per_level_above_first": 100
+  },
+  "max_level": 3,
+  "min_cost": {
+    "base": 75,
+    "per_level_above_first": 75
+  },
+  "slots": [
+    "head"
+  ],
+  "supported_items": "#minecraft:enchantable/head_armor",
+  "weight": 2
+}

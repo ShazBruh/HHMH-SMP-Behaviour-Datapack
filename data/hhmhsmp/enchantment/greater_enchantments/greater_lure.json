@@ -1,0 +1,39 @@
+{
+  "anvil_cost": 30,
+  "description": {
+    "text": "Greater Lure",
+    "type": "text",
+    "color": "#FF55FF"
+  },
+  "effects": {
+    "minecraft:fishing_time_reduction": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": {
+            "type": "minecraft:linear",
+            "base": 9.5,
+            "per_level_above_first": 9.5
+          }
+        }
+      }
+    ]
+  },
+  "exclusive_set": [
+    "minecraft:lure"
+  ],
+  "max_cost": {
+    "base": 100,
+    "per_level_above_first": 100
+  },
+  "max_level": 3,
+  "min_cost": {
+    "base": 75,
+    "per_level_above_first": 75
+  },
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "#minecraft:enchantable/fishing",
+  "weight": 2
+}

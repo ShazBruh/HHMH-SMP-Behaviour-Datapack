@@ -1,0 +1,38 @@
+{
+  "anvil_cost": 30,
+  "description": {
+    "text": "Greater Efficiency",
+    "type": "text",
+    "color": "#FF55FF"
+  },
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "amount": {
+          "type": "minecraft:levels_squared",
+          "added": 26.0
+        },
+        "attribute": "minecraft:mining_efficiency",
+        "id": "hhmhsmp:enchantment.greater_efficiency",
+        "operation": "add_value"
+      }
+    ]
+  },
+  "exclusive_set": [
+    "minecraft:efficiency"
+  ],
+  "max_cost": {
+    "base": 100,
+    "per_level_above_first": 100
+  },
+  "max_level": 5,
+  "min_cost": {
+    "base": 75,
+    "per_level_above_first": 75
+  },
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "#minecraft:enchantable/mining",
+  "weight": 10
+}

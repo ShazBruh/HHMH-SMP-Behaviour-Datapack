@@ -1,0 +1,30 @@
+{
+  "parent": "minecraft:adventure/root",
+  "criteria": {
+    "luck_effect": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "minecraft:luck": {}
+        }
+      }
+    }
+  },
+  "display": {
+    "description": "Become lucky!",
+    "frame": "task",
+    "icon": {
+      "id": "minecraft:rabbit_foot"
+    },
+    "title": "Happy Go Lucky"
+  },
+  "requirements": [
+    [
+      "luck_effect"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  },
+  "sends_telemetry_event": true
+}

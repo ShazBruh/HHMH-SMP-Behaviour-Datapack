@@ -1,0 +1,54 @@
+{
+  "anvil_cost": 30,
+  "description": {
+    "text": "Turbo Charge",
+    "type": "text",
+    "color": "#FF55FF"
+  },
+  "effects": {
+    "minecraft:crossbow_charge_time": {
+      "type": "minecraft:add",
+      "value": {
+        "type": "minecraft:linear",
+        "base": -1.2,
+        "per_level_above_first": -1.2
+      }
+    },
+    "minecraft:crossbow_charging_sounds": [
+      {
+        "end": "minecraft:item.crossbow.loading_end",
+        "start": "minecraft:item.crossbow.quick_charge_1"
+      },
+      {
+        "end": "minecraft:item.crossbow.loading_end",
+        "start": "minecraft:item.crossbow.quick_charge_2"
+      },
+      {
+        "end": "minecraft:item.crossbow.loading_end",
+        "start": "minecraft:item.crossbow.quick_charge_3"
+      }
+    ]
+  },
+  "exclusive_set": [
+    "minecraft:piercing",
+    "minecraft:infinity",
+    "minecraft:mending",
+    "minecraft:quick_charge",
+    "hhmhsmp:tension"
+  ],
+  "max_cost": {
+    "base": 100,
+    "per_level_above_first": 100
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 75,
+    "per_level_above_first": 75
+  },
+  "slots": [
+    "mainhand",
+    "offhand"
+  ],
+  "supported_items": "#minecraft:enchantable/crossbow",
+  "weight": 1
+}

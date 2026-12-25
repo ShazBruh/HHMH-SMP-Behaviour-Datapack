@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:adventure/kill_warden",
+  "criteria": {
+    "killed_warden": {
+      "conditions": {
+        "player": {
+          "minecraft:equipment": {
+            "mainhand": {
+              "items": "minecraft:air"
+            }
+          }
+        },
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:entity_type": "minecraft:warden"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "description": "Kill the Warden with your bare hand. Is the Warden not scary enough?",
+    "icon": {
+      "id": "minecraft:warden_spawn_egg"
+    },
+    "title": "Aggresive Punching Bag",
+    "frame": "challenge"
+  },
+  "sends_telemetry_event": true
+}

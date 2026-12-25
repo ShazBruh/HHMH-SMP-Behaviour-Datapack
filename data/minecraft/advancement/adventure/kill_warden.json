@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:adventure/avoid_vibration",
+  "criteria": {
+    "killed_warden": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:entity_type": "minecraft:warden"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "description": "Kill destruction itself...",
+    "icon": {
+      "id": "minecraft:sculk_shrieker"
+    },
+    "title": "Destruction 100",
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "killed_warden"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

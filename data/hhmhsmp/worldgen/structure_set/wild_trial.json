@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "hhmhsmp:wild_trial",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 16,
+    "separation": 4,
+    "salt": 44820439
+  }
+}

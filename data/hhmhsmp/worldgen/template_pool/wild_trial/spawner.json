@@ -1,0 +1,42 @@
+{
+  "name": "hhmhsmp:wild_trial/spawner",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "hhmhsmp:wild_trial/spawner/spawner_1",
+        "processors": "minecraft:empty"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "hhmhsmp:wild_trial/spawner/spawner_2",
+        "processors": "minecraft:empty"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "hhmhsmp:wild_trial/spawner/spawner_3",
+        "processors": "minecraft:empty"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "hhmhsmp:wild_trial/spawner/spawner_4",
+        "processors": "minecraft:empty"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:story/mine_diamond",
+  "criteria": {
+    "diamond_pickaxe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:diamond_pickaxe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": "Upgrade your upgraded Pickaxe",
+    "icon": {
+      "id": "minecraft:diamond_pickaxe"
+    },
+    "title": "Diamond is Unbreakable"
+  },
+  "requirements": [
+    [
+      "diamond_pickaxe"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

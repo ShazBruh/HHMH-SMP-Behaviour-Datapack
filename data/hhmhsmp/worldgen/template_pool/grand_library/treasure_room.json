@@ -1,0 +1,24 @@
+{
+  "name": "hhmhsmp:grand_library/treasure_room",
+  "fallback": "hhmhsmp:grand_library/corridor_end",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "hhmhsmp:grand_library/treasure_room/treasure_room_1",
+        "processors": "minecraft:empty"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "hhmhsmp:grand_library/treasure_room/treasure_room_2",
+        "processors": "minecraft:empty"
+      }
+    }
+  ]
+}

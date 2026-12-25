@@ -1,0 +1,47 @@
+{
+  "anvil_cost": 30,
+  "description": {
+    "text": "Greater Sweeping Edge",
+    "type": "text",
+    "color": "#FF55FF"
+  },
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "amount": {
+          "type": "minecraft:fraction",
+          "denominator": {
+            "type": "minecraft:linear",
+            "base": 3.0,
+            "per_level_above_first": 0.0
+          },
+          "numerator": {
+            "type": "minecraft:linear",
+            "base": 1.0,
+            "per_level_above_first": 1.0
+          }
+        },
+        "attribute": "minecraft:sweeping_damage_ratio",
+        "id": "minecraft:enchantment.sweeping_edge",
+        "operation": "add_value"
+      }
+    ]
+  },
+  "exclusive_set": [
+    "minecraft:sweeping_edge"
+  ],
+  "max_cost": {
+    "base": 100,
+    "per_level_above_first": 100
+  },
+  "max_level": 3,
+  "min_cost": {
+    "base": 75,
+    "per_level_above_first": 75
+  },
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "#minecraft:enchantable/sweeping",
+  "weight": 2
+}

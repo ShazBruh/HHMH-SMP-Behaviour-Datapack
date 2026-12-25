@@ -1,0 +1,16 @@
+{
+  "parent": "minecraft:story/enchant_item",
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": "Apply an Enchanted Book with a greater enchantment to any items",
+    "icon": {
+      "id": "minecraft:enchanted_book"
+    },
+    "title": "Greater the Better"
+  },
+  "sends_telemetry_event": false
+}

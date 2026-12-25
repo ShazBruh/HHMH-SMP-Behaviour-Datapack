@@ -1,0 +1,36 @@
+{
+  "anvil_cost": 5,
+  "description": "Courage",
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "amount": {
+            "type": "minecraft:linear",
+            "base": 2,
+            "per_level_above_first": 2
+        },
+        "attribute": "minecraft:max_health",
+        "id": "hhmhsmp:enchantment.courage",
+        "operation": "add_value"
+      }
+    ]
+  },
+  "supported_items": "#minecraft:chest_armor",
+  "exclusive_set": [
+    "minecraft:protection",
+    "hhmhsmp:greater_enchantments/greater_protection"
+  ],
+  "max_cost": {
+    "base": 50,
+    "per_level_above_first": 20
+  },
+  "max_level": 10,
+  "min_cost": {
+    "base": 30,
+    "per_level_above_first": 15
+  },
+  "slots": [
+      "armor"
+  ],
+  "weight": 1
+}

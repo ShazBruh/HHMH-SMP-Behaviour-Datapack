@@ -1,0 +1,42 @@
+{
+  "anvil_cost": 0,
+  "description": "Curse of Heaviness",
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "amount": {
+            "type": "minecraft:linear",
+            "base": 0.05,
+            "per_level_above_first": 0
+        },
+        "attribute": "minecraft:gravity",
+        "id": "hhmhsmp:enchantment.heaviness_curse.gravity",
+        "operation": "add_value"
+      },
+      {
+        "amount": {
+            "type": "minecraft:linear",
+            "base": -0.2,
+            "per_level_above_first": 0
+        },
+        "attribute": "minecraft:movement_speed",
+        "id": "hhmhsmp:enchantment.heaviness_curse.movement_speed",
+        "operation": "add_multiplied_base"
+      }
+    ]
+  },
+  "supported_items": "#minecraft:enchantable/armor",
+  "max_cost": {
+    "base": 50,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 25,
+    "per_level_above_first": 0
+  },
+  "slots": [
+      "armor"
+  ],
+  "weight": 1
+}

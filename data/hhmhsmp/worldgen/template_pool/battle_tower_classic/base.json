@@ -1,0 +1,15 @@
+{
+  "name": "hhmhsmp:battle_tower_classic/base",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "hhmhsmp:battle_tower_classic/base/base_1",
+        "processors": "minecraft:empty"
+      }
+    }
+  ]
+}

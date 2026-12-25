@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:story/enter_the_end",
+  "display": {
+    "icon": {
+      "id": "minecraft:spawner"
+    },
+    "title": "Endless Suffering",
+    "description": "Test your strength in the Endless Tower"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

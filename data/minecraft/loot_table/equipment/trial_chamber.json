@@ -1,0 +1,559 @@
+{
+  "type": "minecraft:equipment",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": {
+            "pools": [
+              {
+                "conditions": [
+                  {
+                    "chance": 0.75,
+                    "condition": "minecraft:random_chance"
+                  }
+                ],
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "components": {
+                          "minecraft:trim": {
+                            "material": "minecraft:copper",
+                            "pattern": "minecraft:bolt"
+                          }
+                        },
+                        "function": "minecraft:set_components"
+                      },
+                      {
+                        "enchantments": {
+                          "minecraft:protection": 4,
+                          "hhmhsmp:toughened": 3
+                        },
+                        "function": "minecraft:set_enchantments"
+                      }
+                    ],
+                    "name": "minecraft:copper_helmet"
+                  }
+                ],
+                "rolls": 1
+              },
+              {
+                "conditions": [
+                  {
+                    "chance": 0.75,
+                    "condition": "minecraft:random_chance"
+                  }
+                ],
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "components": {
+                          "minecraft:trim": {
+                            "material": "minecraft:copper",
+                            "pattern": "minecraft:bolt"
+                          }
+                        },
+                        "function": "minecraft:set_components"
+                      },
+                      {
+                        "enchantments": {
+                          "minecraft:protection": 4,
+                          "hhmhsmp:toughened": 3
+                        },
+                        "function": "minecraft:set_enchantments"
+                      }
+                    ],
+                    "name": "minecraft:copper_chestplate"
+                  }
+                ],
+                "rolls": 1
+              },
+              {
+                "conditions": [
+                  {
+                    "chance": 0.75,
+                    "condition": "minecraft:random_chance"
+                  }
+                ],
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "components": {
+                          "minecraft:trim": {
+                            "material": "minecraft:copper",
+                            "pattern": "minecraft:bolt"
+                          }
+                        },
+                        "function": "minecraft:set_components"
+                      },
+                      {
+                        "enchantments": {
+                          "minecraft:protection": 4,
+                          "hhmhsmp:toughened": 3
+                        },
+                        "function": "minecraft:set_enchantments"
+                      }
+                    ],
+                    "name": "minecraft:copper_leggings"
+                  }
+                ],
+                "rolls": 1
+              },
+              {
+                "conditions": [
+                  {
+                    "chance": 0.75,
+                    "condition": "minecraft:random_chance"
+                  }
+                ],
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "components": {
+                          "minecraft:trim": {
+                            "material": "minecraft:copper",
+                            "pattern": "minecraft:bolt"
+                          }
+                        },
+                        "function": "minecraft:set_components"
+                      },
+                      {
+                        "enchantments": {
+                          "minecraft:protection": 4,
+                          "hhmhsmp:toughened": 3
+                        },
+                        "function": "minecraft:set_enchantments"
+                      }
+                    ],
+                    "name": "minecraft:copper_boots"
+                  }
+                ],
+                "rolls": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": {
+            "pools": [
+              {
+                "conditions": [
+                  {
+                    "chance": 0.75,
+                    "condition": "minecraft:random_chance"
+                  }
+                ],
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "components": {
+                          "minecraft:trim": {
+                            "material": "minecraft:copper",
+                            "pattern": "minecraft:bolt"
+                          }
+                        },
+                        "function": "minecraft:set_components"
+                      },
+                      {
+                        "enchantments": {
+                          "minecraft:protection": 4
+                        },
+                        "function": "minecraft:set_enchantments"
+                      }
+                    ],
+                    "name": "minecraft:iron_helmet"
+                  }
+                ],
+                "rolls": 1
+              },
+              {
+                "conditions": [
+                  {
+                    "chance": 0.75,
+                    "condition": "minecraft:random_chance"
+                  }
+                ],
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "components": {
+                          "minecraft:trim": {
+                            "material": "minecraft:copper",
+                            "pattern": "minecraft:bolt"
+                          }
+                        },
+                        "function": "minecraft:set_components"
+                      },
+                      {
+                        "enchantments": {
+                          "minecraft:protection": 4
+                        },
+                        "function": "minecraft:set_enchantments"
+                      }
+                    ],
+                    "name": "minecraft:iron_chestplate"
+                  }
+                ],
+                "rolls": 1
+              },
+              {
+                "conditions": [
+                  {
+                    "chance": 0.75,
+                    "condition": "minecraft:random_chance"
+                  }
+                ],
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "components": {
+                          "minecraft:trim": {
+                            "material": "minecraft:copper",
+                            "pattern": "minecraft:bolt"
+                          }
+                        },
+                        "function": "minecraft:set_components"
+                      },
+                      {
+                        "enchantments": {
+                          "minecraft:protection": 4
+                        },
+                        "function": "minecraft:set_enchantments"
+                      }
+                    ],
+                    "name": "minecraft:iron_leggings"
+                  }
+                ],
+                "rolls": 1
+              },
+              {
+                "conditions": [
+                  {
+                    "chance": 0.75,
+                    "condition": "minecraft:random_chance"
+                  }
+                ],
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "components": {
+                          "minecraft:trim": {
+                            "material": "minecraft:copper",
+                            "pattern": "minecraft:bolt"
+                          }
+                        },
+                        "function": "minecraft:set_components"
+                      },
+                      {
+                        "enchantments": {
+                          "minecraft:protection": 4
+                        },
+                        "function": "minecraft:set_enchantments"
+                      }
+                    ],
+                    "name": "minecraft:iron_boots"
+                  }
+                ],
+                "rolls": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": {
+            "pools": [
+              {
+                "conditions": [
+                  {
+                    "chance": 0.75,
+                    "condition": "minecraft:random_chance"
+                  }
+                ],
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "components": {
+                          "minecraft:trim": {
+                            "material": "minecraft:copper",
+                            "pattern": "minecraft:bolt"
+                          }
+                        },
+                        "function": "minecraft:set_components"
+                      },
+                      {
+                        "enchantments": {
+                          "minecraft:protection": 4
+                        },
+                        "function": "minecraft:set_enchantments"
+                      }
+                    ],
+                    "name": "minecraft:diamond_helmet"
+                  }
+                ],
+                "rolls": 1
+              },
+              {
+                "conditions": [
+                  {
+                    "chance": 0.75,
+                    "condition": "minecraft:random_chance"
+                  }
+                ],
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "components": {
+                          "minecraft:trim": {
+                            "material": "minecraft:copper",
+                            "pattern": "minecraft:bolt"
+                          }
+                        },
+                        "function": "minecraft:set_components"
+                      },
+                      {
+                        "enchantments": {
+                          "minecraft:protection": 4
+                        },
+                        "function": "minecraft:set_enchantments"
+                      }
+                    ],
+                    "name": "minecraft:diamond_chestplate"
+                  }
+                ],
+                "rolls": 1
+              },
+              {
+                "conditions": [
+                  {
+                    "chance": 0.75,
+                    "condition": "minecraft:random_chance"
+                  }
+                ],
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "components": {
+                          "minecraft:trim": {
+                            "material": "minecraft:copper",
+                            "pattern": "minecraft:bolt"
+                          }
+                        },
+                        "function": "minecraft:set_components"
+                      },
+                      {
+                        "enchantments": {
+                          "minecraft:protection": 4
+                        },
+                        "function": "minecraft:set_enchantments"
+                      }
+                    ],
+                    "name": "minecraft:diamond_leggings"
+                  }
+                ],
+                "rolls": 1
+              },
+              {
+                "conditions": [
+                  {
+                    "chance": 0.75,
+                    "condition": "minecraft:random_chance"
+                  }
+                ],
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "components": {
+                          "minecraft:trim": {
+                            "material": "minecraft:copper",
+                            "pattern": "minecraft:bolt"
+                          }
+                        },
+                        "function": "minecraft:set_components"
+                      },
+                      {
+                        "enchantments": {
+                          "minecraft:protection": 4
+                        },
+                        "function": "minecraft:set_enchantments"
+                      }
+                    ],
+                    "name": "minecraft:diamond_boots"
+                  }
+                ],
+                "rolls": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": {
+            "pools": [
+              {
+                "conditions": [
+                  {
+                    "chance": 0.75,
+                    "condition": "minecraft:random_chance"
+                  }
+                ],
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "components": {
+                          "minecraft:trim": {
+                            "material": "minecraft:amethyst",
+                            "pattern": "minecraft:flow"
+                          }
+                        },
+                        "function": "minecraft:set_components"
+                      },
+                      {
+                        "enchantments": {
+                          "hhmhsmp:greater_enchantments/greater_protection": 4,
+                          "hhmhsmp:toughened": 3
+                        },
+                        "function": "minecraft:set_enchantments"
+                      }
+                    ],
+                    "name": "minecraft:diamond_helmet"
+                  }
+                ],
+                "rolls": 1
+              },
+              {
+                "conditions": [
+                  {
+                    "chance": 0.75,
+                    "condition": "minecraft:random_chance"
+                  }
+                ],
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "components": {
+                          "minecraft:trim": {
+                            "material": "minecraft:amethyst",
+                            "pattern": "minecraft:flow"
+                          }
+                        },
+                        "function": "minecraft:set_components"
+                      },
+                      {
+                        "enchantments": {
+                          "minecraft:fire_protection": 4,
+                          "hhmhsmp:courage": 10,
+                          "hhmhsmp:toughened": 3
+                        },
+                        "function": "minecraft:set_enchantments"
+                      }
+                    ],
+                    "name": "minecraft:diamond_chestplate"
+                  }
+                ],
+                "rolls": 1
+              },
+              {
+                "conditions": [
+                  {
+                    "chance": 0.75,
+                    "condition": "minecraft:random_chance"
+                  }
+                ],
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "components": {
+                          "minecraft:trim": {
+                            "material": "minecraft:amethyst",
+                            "pattern": "minecraft:flow"
+                          }
+                        },
+                        "function": "minecraft:set_components"
+                      },
+                      {
+                        "enchantments": {
+                          "hhmhsmp:greater_enchantments/greater_protection": 4,
+                          "hhmhsmp:toughened": 3
+                        },
+                        "function": "minecraft:set_enchantments"
+                      }
+                    ],
+                    "name": "minecraft:diamond_leggings"
+                  }
+                ],
+                "rolls": 1
+              },
+              {
+                "conditions": [
+                  {
+                    "chance": 0.75,
+                    "condition": "minecraft:random_chance"
+                  }
+                ],
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "components": {
+                          "minecraft:trim": {
+                            "material": "minecraft:amethyst",
+                            "pattern": "minecraft:flow"
+                          }
+                        },
+                        "function": "minecraft:set_components"
+                      },
+                      {
+                        "enchantments": {
+                          "hhmhsmp:greater_enchantments/greater_protection": 4,
+                          "hhmhsmp:toughened": 3
+                        },
+                        "function": "minecraft:set_enchantments"
+                      }
+                    ],
+                    "name": "minecraft:diamond_boots"
+                  }
+                ],
+                "rolls": 1
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

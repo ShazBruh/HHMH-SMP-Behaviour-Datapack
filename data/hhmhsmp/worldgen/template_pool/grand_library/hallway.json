@@ -1,0 +1,24 @@
+{
+  "name": "hhmhsmp:grand_library/hallway",
+  "fallback": "hhmhsmp:grand_library/corridor_end",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "hhmhsmp:grand_library/hallway/hallway_1",
+        "processors": "minecraft:empty"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "hhmhsmp:grand_library/hallway/hallway_2",
+        "processors": "minecraft:empty"
+      }
+    }
+  ]
+}

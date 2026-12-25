@@ -1,0 +1,11 @@
+{
+  "values": [
+   "minecraft:fire_aspect",
+   "hhmhsmp:extinguishing",
+   "hhmhsmp:frost_aspect",
+   "hhmhsmp:poison_aspect",
+   "hhmhsmp:withering_touch",
+   "hhmhsmp:death_touch",
+   "hhmhsmp:greater_enchantments/greater_fire_aspect"
+  ]
+}

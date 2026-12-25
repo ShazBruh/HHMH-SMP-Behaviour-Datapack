@@ -1,0 +1,44 @@
+{
+  "anvil_cost": 30,
+  "description": {
+    "text": "Death Touch",
+    "type": "text",
+    "color": "#FF55FF"
+  },
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "affected": "victim",
+        "effect": {
+          "type": "minecraft:apply_mob_effect",
+          "max_duration": {
+            "type": "minecraft:linear",
+            "base": 2,
+            "per_level_above_first": 0
+          },
+          "max_amplifier": 0.0,
+          "min_amplifier": 0.0,
+          "min_duration": 2,
+          "to_apply": "minecraft:instant_damage"
+        },
+        "enchanted": "attacker"
+      }
+    ]
+  },
+  "exclusive_set": "#hhmhsmp:exclusive_set/damage_effect",
+  "max_cost": {
+    "base": 100,
+    "per_level_above_first": 100
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 75,
+    "per_level_above_first": 75
+  },
+  "slots": [
+    "mainhand"
+  ],
+  "primary_items": "#minecraft:enchantable/melee_weapon",
+  "supported_items": "#minecraft:enchantable/fire_aspect",
+  "weight": 2
+}

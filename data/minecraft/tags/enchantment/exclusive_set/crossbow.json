@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:multishot",
+    "minecraft:piercing",
+    "hhmhsmp:greater_enchantments/greater_multishot",
+    "hhmhsmp:tension",
+    "hhmhsmp:greater_enchantments/greater_tension"
+  ]
+}

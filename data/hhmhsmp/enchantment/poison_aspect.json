@@ -1,0 +1,40 @@
+{
+  "anvil_cost": 2,
+  "description": "Poison Aspect",
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "affected": "victim",
+        "effect": {
+          "type": "minecraft:apply_mob_effect",
+          "max_duration": {
+            "type": "minecraft:linear",
+            "base": 3,
+            "per_level_above_first": 2
+          },
+          "max_amplifier": 1.0,
+          "min_amplifier": 1.0,
+          "min_duration": 3,
+          "to_apply": "minecraft:poison"
+        },
+        "enchanted": "attacker"
+      }
+    ]
+  },
+  "exclusive_set": "#hhmhsmp:exclusive_set/damage_effect",
+  "max_cost": {
+    "base": 60,
+    "per_level_above_first": 20
+  },
+  "max_level": 2,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 20
+  },
+  "slots": [
+    "mainhand"
+  ],
+  "primary_items": "#minecraft:enchantable/melee_weapon",
+  "supported_items": "#minecraft:enchantable/fire_aspect",
+  "weight": 2
+}

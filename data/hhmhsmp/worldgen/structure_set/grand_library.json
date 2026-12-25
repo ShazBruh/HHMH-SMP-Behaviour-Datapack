@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "hhmhsmp:grand_library",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 96,
+    "separation": 32,
+    "salt": 547783467
+  }
+}

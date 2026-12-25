@@ -1,0 +1,33 @@
+{
+  "anvil_cost": 5,
+  "description": "Resilient",
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "amount": {
+            "type": "minecraft:linear",
+            "base": 0.2,
+            "per_level_above_first": 0.2
+        },
+        "attribute": "minecraft:armor_toughness",
+        "id": "hhmhsmp:enchantment.resilient",
+        "operation": "add_value"
+      }
+    ]
+  },
+  "supported_items": "minecraft:shield",
+  "max_cost": {
+    "base": 75,
+    "per_level_above_first": 25
+  },
+  "max_level": 10,
+  "min_cost": {
+    "base": 25,
+    "per_level_above_first": 25
+  },
+  "slots": [
+      "offhand",
+      "mainhand"
+  ],
+  "weight": 1
+}

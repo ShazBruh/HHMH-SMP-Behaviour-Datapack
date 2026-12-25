@@ -1,0 +1,24 @@
+{
+  "description": "Curse of Breaking",
+  "supported_items": "#minecraft:enchantable/durability",
+  "weight": 1,
+  "max_cost": {
+    "base": 50,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 25,
+    "per_level_above_first": 0
+  },
+  "exclusive_set": [
+    "minecraft:unbreaking",
+    "minecraft:mending",
+    "hhmhsmp:greater_enchantments/greater_unbreaking",
+    "hhmhsmp:greater_enchantments/greater_mending"
+  ],
+  "anvil_cost": 0,
+  "slots": [
+    "any"
+  ]
+}
